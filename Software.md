@@ -1,4 +1,4 @@
-This page provides details of the software I use during development.
+This page provides details of the installed software I have for development.
 
 ## Visual Studio
 [Downloads](https://visualstudio.microsoft.com/downloads/)

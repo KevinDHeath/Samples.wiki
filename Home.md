@@ -1,8 +1,8 @@
-Welcome to the Samples wiki!
+### Welcome to the Samples wiki!
 
 Learn about my [technical references](References)
 
-Learn about my [development software](Software)
+Learn about my [installed software](Software)
 
 ### GitHub Actions
 > _February 7, 2024_ - Updated actions for Node.js 20\
