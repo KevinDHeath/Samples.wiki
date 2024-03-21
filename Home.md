@@ -1,4 +1,5 @@
-### Welcome to the Samples wiki!
+**Welcome to the Samples wiki!**
+
 This repository containing projects generated using the .NET templates and can be used by
 Visual Studio *and* Visual Studio Code.
 

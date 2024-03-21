@@ -1,4 +1,4 @@
 [Home](Home)\
-[GitHub Actions](GitHub-Actions)\
 [References](References)\
-[Software](Software)
+[Software](Software)\
+[GitHub Actions](GitHub-Actions)
