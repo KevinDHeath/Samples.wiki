@@ -1,4 +1,4 @@
-This page provides references used during development.
+This page provides links to references I use during development.
 
 - [Cascading Style Sheets](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Bulma: The modern CSS framework](https://bulma.io/)
