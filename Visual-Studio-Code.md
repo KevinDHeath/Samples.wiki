@@ -11,7 +11,8 @@
 3. Clear all existing test results and reload VS Code.
 4. The output window for `C# Dev Kit - Test Explorer` should show 'Using custom runsettings file at: ...'
 
-`settings.json`
+`settings.json`\
+`dotnet.unitTests.runSettingsPath": ".\\tests\\unittest.runsettings",`
 
 </details>
 
@@ -26,5 +27,21 @@
 `tasks.json`
 
 </details>
+
+---
+
+- [Most or all Blazor components show up with warnings](https://code.visualstudio.com/docs/csharp/cs-dev-kit-faq#_razor-editor)
+```powershell
+Installing Razor Telemetry Version = 7.0.0-preview.24165.1...
+Platform: win32, x86_64
+Downloading package 'Razor Language Server Telemetry (Windows / x64)' (9680 KB).................... Done!
+Validating download...
+Integrity Check succeeded.
+Installing package 'Razor Language Server Telemetry (Windows / x64)'
+Finished
+```
+- [VSCode shows error for WPF project](https://github.com/dotnet/vscode-csharp/issues/5958)\
+[The name 'InitializeComponent' does not exist in the current context (CS0103), MainWindow.xaml.cs](https://github.com/dotnet/vscode-csharp/issues/6863)
+
 
 </details>
