@@ -9,4 +9,4 @@ Learn about my [installed software](Software)
 
 Learn about my [GitHub actions](GitHub-Actions)
 
-Learn about [Visual Studio Code](.\VSCode\Visual-Studio-Code.md)
+Learn about [Visual Studio Code](VSCode\Visual Studio Code.md)
