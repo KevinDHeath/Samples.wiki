@@ -1,1 +1,1 @@
-Samples repository Wiki site &nbsp;&nbsp; [Kevin D. Heath](https://kevindheath.github.io/)
+[Kevin D. Heath](https://kevindheath.github.io/) &nbsp;&nbsp; [License](https://github.com/KevinDHeath/Samples/blob/main/LICENSE)
