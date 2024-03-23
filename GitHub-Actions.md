@@ -2,14 +2,14 @@
 - I use this internal reusable workflow for the Pull Request Merge and Publish Packages actions. It can also be
 manually initiated.
 
-![dotnet](_img/wf-build.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![dotnet](_img/wf-build.png)
 
 - The Run Tests action is manually initiated anytime the coverage reports need to be produced.
 The powershell script can also be run locally to check for any failures before pushing any changes to GitHub.\
 See [Visual Studio Code > .NET Tools](https://github.com/KevinDHeath/Samples/wiki/Visual-Studio-Code) for
 instructions on installing the ReportGenerator tool locally.
 
-![tests](_img/wf-run-tests.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![tests](_img/wf-run-tests.png)
 
 ## Referenced Actions
 - [actions/checkout](https://github.com/marketplace/actions/checkout)
