@@ -1,4 +1,3 @@
-## My Actions
 I use this internal reusable workflow for the Pull Request Merge and Publish Packages actions. It can also be
 manually initiated.
 
