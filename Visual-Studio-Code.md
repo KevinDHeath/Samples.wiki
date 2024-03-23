@@ -1,6 +1,6 @@
 Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop and is available
 for Windows, macOS and Linux. It comes with built-in support for JavaScript, TypeScript and Node.js and has a
-rich ecosystem of extensions for other languages and run-times (such as C++, C#, Java, Python, PHP, Go, .NET).
+rich ecosystem of extensions for other languages and run-times (such as C++, C#, Java, Python, PHP, Go, .NET).\
 See [Installed Software](https://github.com/KevinDHeath/Samples/wiki/Software#visual-studio) for a list of extensions I use.
 
 <details><summary>Shortcuts</summary>
