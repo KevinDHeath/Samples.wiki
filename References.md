@@ -2,19 +2,18 @@ This page provides links to technical references I use for development.
 
 - [Cascading Style Sheets](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Bulma: The modern CSS framework](https://bulma.io/)
-- [Markdown Basics](https://www.markdownguide.org/cheat-sheet/)
+- [Markdown Guide](https://www.markdownguide.org/getting-started/)
 - [Markdown Emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
-- [Markdown Supported Languages](https://github.com/jincheng9/markdown_supported_languages)
 
-## Git and GitHub repositories
+## Git and GitHub
 - [Git Reference](https://git-scm.com/docs)
+- [GitHub Docs](https://docs.github.com/en)
 - [Creating and managing repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories)
-- [Adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
 - [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
 - [Adding a workflow status badge](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/adding-a-workflow-status-badge)
-- [Commit Activity badges](https://shields.io/badges/git-hub-commit-activity)
-- [Issues or Pull Requests badges](https://shields.io/badges/git-hub-issues-or-pull-requests)
-- [Actions Workflow Status badges](https://shields.io/badges/git-hub-actions-workflow-status)
+- [GitHub Actions Workflow Status](https://shields.io/badges/git-hub-actions-workflow-status)
+- [Markdown Supported Languages](https://github.com/jincheng9/markdown_supported_languages)
+- [Adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
 
 ## NuGet package management
 - [Create a NuGet package using MSBuild](https://learn.microsoft.com/en-us/nuget/create-packages/creating-a-package-msbuild)
