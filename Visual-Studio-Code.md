@@ -1,5 +1,7 @@
-See [Installed Software](https://github.com/KevinDHeath/Samples/wiki/Software#visual-studio) for a list of extensions I have installed.\
-See [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings) for configuration options.
+Visual Studio Code is a lightweight but powerful source code editor which runs on your desktop and is available
+for Windows, macOS and Linux. It comes with built-in support for JavaScript, TypeScript and Node.js and has a
+rich ecosystem of extensions for other languages and run-times (such as C++, C#, Java, Python, PHP, Go, .NET).
+See [Installed Software](https://github.com/KevinDHeath/Samples/wiki/Software#visual-studio) for a list of extensions I use.
 
 <details><summary>Shortcuts</summary>
 
@@ -14,18 +16,32 @@ See [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/
 
 </details>
 
+<details><summary>References</summary>
+
+---
+
+[User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings)
+
+[VS Code Tutorial For C# Developers](https://www.youtube.com/watch?v=O4dCgYicoDg) <sub><sup>(YouTube)</sup></sub> Dec 12, 2023\
+[Writing C# in VS Code Is Finally Awesome!](https://www.youtube.com/watch?v=a-dQYcA2qN4) <sub><sup>(YouTube)</sup></sub> Jun 8, 2023\
+[VSCode for the C# Developer](https://www.youtube.com/watch?v=IlluGh16OKg) <sub><sup>(YouTube)</sup></sub> Jun 7, 2023
+
+---
+
+</details>
+
 <details><summary>C# Dev Kit</summary>
 
 ---
+
 [Using .NET in Visual Studio Code](https://code.visualstudio.com/docs/languages/dotnet)\
 [Working with C#](https://code.visualstudio.com/docs/languages/csharp)\
 [Getting Started with C# in VS Code](https://code.visualstudio.com/docs/csharp/get-started)\
 [Testing with C# Dev Kit](https://code.visualstudio.com/docs/csharp/testing)
 
-
 <details><summary>CLI examples</summary>
 
-```bash
+```powershell
 cd [repository folder]
 dotnet new list # List all template types
 dotnet new [type] --help # Specific options
@@ -95,5 +111,7 @@ Finished
 ```
 [VSCode shows error for WPF project](https://github.com/dotnet/vscode-csharp/issues/5958) -
 "[The name 'InitializeComponent' does not exist in the current context (CS0103)](https://github.com/dotnet/vscode-csharp/issues/6863)"
+
+---
 
 </details>
