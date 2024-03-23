@@ -25,7 +25,7 @@ See [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/
 
 <details><summary>CLI examples</summary>
 
-```shell
+```bash
 cd [repository folder]
 dotnet new list # List all template types
 dotnet new [type] --help # Specific options
