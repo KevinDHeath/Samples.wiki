@@ -115,3 +115,22 @@ Finished
 ---
 
 </details>
+
+<details><summary>.NET Tools</summary>
+
+---
+
+```powershell
+# Code coverage ReportGenerator
+dotnet tool install --global dotnet-reportgenerator-globaltool
+dotnet tool update --global dotnet-reportgenerator-globaltool
+reportgenerator -help
+
+# Entity Framework Core
+dotnet tool install --global dotnet-ef
+dotnet tool update --global dotnet-ef
+dotnet ef -help
+```
+---
+
+</details>
