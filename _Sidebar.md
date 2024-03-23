@@ -1,5 +1,5 @@
 [Home](Home)\
+[GitHub Actions](GitHub-Actions)\
 [References](References)\
 [Software](Software)\
-[GitHub Actions](GitHub-Actions)\
 [Visual Studio Code](Visual-Studio-Code)

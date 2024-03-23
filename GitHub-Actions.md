@@ -1,5 +1,11 @@
 ## My Actions
+- I use this internal reusable workflow for the Pull Request Merge and Publish Packages actions. It can also be
+manually initiated.
+
 ![dotnet](_img/wf-build.png)
+
+- The Run Tests action is manually initiated whenever the coverage reports need to be produced for a release.
+The powershell script can also be run locally to check for any failures before pushing any changes to GitHub.
 
 ![tests](_img/wf-run-tests.png)
 
