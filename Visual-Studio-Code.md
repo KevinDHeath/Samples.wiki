@@ -14,22 +14,24 @@ See [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/
 
 </details>
 
-<details><summary>CLI examples</summary>
+<details><summary>C# Dev Kit</summary>
 
 ---
+[Using .NET in Visual Studio Code](https://code.visualstudio.com/docs/languages/dotnet)\
+[Working with C#](https://code.visualstudio.com/docs/languages/csharp)\
+[Getting Started with C# in VS Code](https://code.visualstudio.com/docs/csharp/get-started)\
+[Testing with C# Dev Kit](https://code.visualstudio.com/docs/csharp/testing)
 
-```powershell
+
+<details><summary>CLI examples</summary>
+
+```shell
 cd [repository folder]
 dotnet new list # List all template types
 dotnet new [type] --help # Specific options
 
 dotnet new gitignore
 dotnet new sln --name Samples
-
-git init
-git remote add origin https://github.com/KevinDHeath/Samples.git
-git branch -M main
-code .  # Start VS Code
 
 md src
 cd src
@@ -39,41 +41,41 @@ cd ..
 dotnet sln add src\WebAPI\WebAPI.csproj
 
 dotnet list package # List referenced packages
-git remote set-url origin https://github.com/KevinDHeath/Samples # Repo name change
+code . # Start VS Code
 ```
----
 
 </details>
 
-<details><summary>C# Dev Kit</summary>
+<details><summary>Launch ASP.NET Core API with no browser</summary>
 
----
-- [Using .NET in Visual Studio Code](https://code.visualstudio.com/docs/languages/dotnet)
-- [Working with C#](https://code.visualstudio.com/docs/languages/csharp)
-- [Getting Started with C# in VS Code](https://code.visualstudio.com/docs/csharp/get-started)
-- [Testing with C# Dev Kit](https://code.visualstudio.com/docs/csharp/testing)
+- `Properties\launchSetting.json` [Reference](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?view=aspnetcore-8.0#development-and-launchsettingsjson)
 
-<details><summary>Release configuration builds in VS Code</summary>
+1. Open the file in the Properties folder of the project.
+2. Under the profiles section change `"launchBrowser": true` to `"launchBrowser": false`
+   for either `http` or `https` depending on the profile being used.
 
-- [Reference link](https://stackoverflow.com/questions/77701021/how-do-i-setup-dotnet-release-config-build-in-visual-studio-code-with-c-sharp-de)
+</details>
 
-1. In the command pallet select `.NET: Generate Assets for Build and Debug` to generate a `.vscode\tasks.json` file.\
-   Modify .vscode\tasks.json - copy to add\
-2. "Tasks: Run Task" / "dotnet build release".
+<details><summary>Release configuration build in VS Code</summary>
 
-`tasks.json`
+- `.vscode\tasks.json` [Reference](https://stackoverflow.com/questions/77701021/how-do-i-setup-dotnet-release-config-build-in-visual-studio-code-with-c-sharp-de)
+
+1. In the command pallet select `.NET: Generate Assets for Build and Debug` to generate a `.vscode\tasks.json` file.
+2. Open the file and copy the generated task with a label of `dotnet build release`.
+3. Add `"--configuration=Release"` to the `args` section.
+4. To execute a release build use the command palette "Tasks: Run Task" / "dotnet build release".
 
 </details>
 
 <details><summary>Define .runsettings for unit test execution</summary>
 
-- [Reference link](https://github.com/microsoft/vscode-dotnettools/issues/156)
+- `.vscode\settings.json` [Reference](https://github.com/microsoft/vscode-dotnettools/issues/156)
 
-1. In Settings, search for `.runsettings` *(Extensions > C# > Debugger > Dotnet > Unit Tests: Run Settings Path)*2. Enter the path relative to the root folder, e.g.: `tests\unittest.runsettings`
-3. Clear all existing test results and reload VS Code.
+1. In VSCode settings, search for `.runsettings` *(Extensions > C# > Debugger > Dotnet > Unit Tests: Run Settings Path).\
+Enter the path relative to the root folder, e.g.: `tests\unittest.runsettings`
+3. Clear all existing test results and restart VS Code.
 4. The output window for `C# Dev Kit - Test Explorer` should show 'Using custom runsettings file at: ...'
 
-`settings.json`\
 `dotnet.unitTests.runSettingsPath": ".\\tests\\unittest.runsettings",`
 
 </details>
