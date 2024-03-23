@@ -41,22 +41,7 @@ dotnet sln add src\WebAPI\WebAPI.csproj
 dotnet list package # List referenced packages
 git remote set-url origin https://github.com/KevinDHeath/Samples # Repo name change
 ```
-
-- Install Entity Framework Tools
-```powershell
-dotnet tool install --global dotnet-ef
-dotnet-ef
-dotnet tool update --global dotnet-ef
-```
-
-- Create SQLite database
-```powershell
-cd src\BlazorUI
-dotnet-ef migrations add InitialCreate
-dotnet-ef database update
--or-
-dotnet-ef migrations remove
-```
+---
 
 </details>
 
@@ -94,8 +79,9 @@ dotnet-ef migrations remove
 </details>
 
 ---
+**Issues:**
 
-- [Most or all Blazor components show up with warnings](https://code.visualstudio.com/docs/csharp/cs-dev-kit-faq#_razor-editor)
+[Most or all Blazor components show up with warnings](https://code.visualstudio.com/docs/csharp/cs-dev-kit-faq#_razor-editor)
 ```powershell
 Installing Razor Telemetry Version = 7.0.0-preview.24165.1...
 Platform: win32, x86_64
@@ -105,8 +91,7 @@ Integrity Check succeeded.
 Installing package 'Razor Language Server Telemetry (Windows / x64)'
 Finished
 ```
-- [VSCode shows error for WPF project](https://github.com/dotnet/vscode-csharp/issues/5958)\
-[The name 'InitializeComponent' does not exist in the current context (CS0103), MainWindow.xaml.cs](https://github.com/dotnet/vscode-csharp/issues/6863)
-
+[VSCode shows error for WPF project](https://github.com/dotnet/vscode-csharp/issues/5958) -
+"[The name 'InitializeComponent' does not exist in the current context (CS0103)](https://github.com/dotnet/vscode-csharp/issues/6863)"
 
 </details>
