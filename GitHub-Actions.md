@@ -4,7 +4,7 @@ manually initiated.
 ![dotnet](_img/wf-build.png)
 
 The Run Tests action is manually initiated anytime the coverage reports need to be produced.
-The powershell script can also be run locally to check for any failures before pushing any changes to GitHub.\
+The powershell script can also be run locally to check for any failures before pushing changes to GitHub.\
 See [Visual Studio Code > .NET Tools](https://github.com/KevinDHeath/Samples/wiki/Visual-Studio-Code) for
 instructions on installing the ReportGenerator tool locally.
 
