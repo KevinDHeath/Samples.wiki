@@ -22,6 +22,9 @@ See [Installed Software](https://github.com/KevinDHeath/Samples/wiki/Software#vi
 
 [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings)
 
+[.NET CLI overview](https://learn.microsoft.com/en-us/dotnet/core/tools/)\
+[How to manage .NET tools](https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools)
+
 [VS Code Tutorial For C# Developers](https://www.youtube.com/watch?v=O4dCgYicoDg) <sub><sup>(YouTube)</sup></sub> Dec 12, 2023\
 [Writing C# in VS Code Is Finally Awesome!](https://www.youtube.com/watch?v=a-dQYcA2qN4) <sub><sup>(YouTube)</sup></sub> Jun 8, 2023\
 [VSCode for the C# Developer](https://www.youtube.com/watch?v=IlluGh16OKg) <sub><sup>(YouTube)</sup></sub> Jun 7, 2023

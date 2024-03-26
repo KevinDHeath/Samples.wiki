@@ -3,9 +3,9 @@ This page provides details of the installed software I have for development.
 ## Visual Studio
 [Downloads](https://visualstudio.microsoft.com/downloads/)
 
-<details><summary>2022 (Professional) - 17.9.4</summary>
+<details><summary>2022 (Professional) - 17.9.5</summary>
 
-Last update: _March 19, 2024_\
+Last update: _March 26, 2024_\
 Workloads: ASP.NET and web development, .NET desktop development, Data storage and processing
 
 The following extensions are installed:
