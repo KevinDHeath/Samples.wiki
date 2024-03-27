@@ -51,4 +51,4 @@ The following extensions are installed:
 
 ## SQL Server
 - [2020 Developer x64](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) - 16.0 _(October 29, 2023)_
-- [Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) - 19.3 _(January 10, 2024)_
+- [Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) - 20.0 _(March 27, 2024)_
