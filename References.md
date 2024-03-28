@@ -98,7 +98,7 @@ This page provides links to technical references I use for development.
 - [Business Logos](https://www.brandcrowd.com/maker)
 - [Flat Icons](https://www.flaticon.com/)
 - [Image Converter](https://cloudconvert.com/image-converter)
-- [Report Generator](https://github.com/danielpalme/ReportGenerator/wiki) 🔆
+- [Report Generator](https://reportgenerator.io/) 🔆
 - [RegEx testing](https://regex101.com/)
 - [Show metrics for NuGet/GitHub](https://shields.io/badges/)
 - [Simple HTTP Request & Response Service](https://httpbin.org/) 🔆
