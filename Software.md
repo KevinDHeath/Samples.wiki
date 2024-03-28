@@ -42,13 +42,13 @@ The following extensions are installed:
 </details>
 
 ## Tools
-- [Git for Windows 64-bit](https://git-scm.com/) - 2.43.0 *(November 20, 2023)*
-- [ILSpy](https://github.com/icsharpcode/ILSpy) - 8.2.0 *(November 6, 2023)*
-- [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) - 6.0.64 *(August 22, 2022)*
+- [Git for Windows 64-bit](https://git-scm.com/) - 2.44.0 *(February 23, 2024)* 🔆
+- [ILSpy](https://github.com/icsharpcode/ILSpy/releases) - 8.2.0 *(November 6, 2023)*
+- [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer/releases) - 6.0.64 *(August 22, 2022)*
 - [Report Generator](https://github.com/danielpalme/ReportGenerator/releases) - 5.2.4 *(March 28, 2024)* 🔆
-- [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/wiki) - 2024.2.18.0 *(February 20, 2024)*
-- [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio) - 3.4.4 *(April 6, 2023)*
-- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 4.0.4 *(February 6, 2024)*
+- [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/releases) - 2024.2.18.0 *(February 20, 2024)* 🔆
+- [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/releases) - 3.4.4 *(April 6, 2023)*
+- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 4.0.4 *(February 6, 2024)* 🔆
 
 ## SQL Server
 - [2020 Developer x64](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) - 16.0 *(October 29, 2023)*
