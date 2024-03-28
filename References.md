@@ -91,15 +91,15 @@ This page provides links to technical references I use for development.
 - [WiX Toolset Documentation](https://wixtoolset.org/docs/)
 - [WiX Toolset Repository](https://github.com/wixtoolset)
 - [WiX Toolset v4 Tutorial](https://www.firegiant.com/docs/wix/tutorial/)
-- [Deployment Dojo Episodes - Season 1](https://www.youtube.com/playlist?list=PLDlzbQXIs18slmqmdlS10_de_Cps-QRg6) <sub><sup>(YouTube)</sup></sub>
+- [Deployment Dojo Episodes - Season 1](https://www.youtube.com/playlist?list=PLDlzbQXIs18slmqmdlS10_de_Cps-QRg6) <sub><sup>*(YouTube)*</sup></sub>
 - [GitHub repository for the Deployment Dojo](https://github.com/DeploymentDojo/BeltTest)
 
 ## Tools
 - [Business Logos](https://www.brandcrowd.com/maker)
 - [Flat Icons](https://www.flaticon.com/)
 - [Image Converter](https://cloudconvert.com/image-converter)
-- [Report Generator](https://github.com/danielpalme/ReportGenerator/wiki) :high_brightness:
+- [Report Generator](https://github.com/danielpalme/ReportGenerator/wiki) 🔆
 - [RegEx testing](https://regex101.com/)
 - [Show metrics for NuGet/GitHub](https://shields.io/badges/)
-- [Simple HTTP Request & Response Service](https://httpbin.org/) :high_brightness:
+- [Simple HTTP Request & Response Service](https://httpbin.org/) 🔆
 - [YAML Validator](https://www.yamllint.com/)
