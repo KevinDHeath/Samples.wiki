@@ -5,7 +5,7 @@ This page provides details of the installed software I have for development.
 
 <details><summary>2022 (Professional) - 17.9.5</summary>
 
-Last update: *March 26, 2024*\
+Last update: *March 26, 2024* 🔆\
 Workloads: ASP.NET and web development, .NET desktop development, Data storage and processing
 
 The following extensions are installed:
@@ -20,7 +20,7 @@ _Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_ms
 
 <details><summary>Code - 1.87.2</summary>
 
-Last update: *March 13, 2024*
+Last update: *March 13, 2024* 🔆
 
 The following extensions are installed:
 - [.NET Core User Secrets](https://marketplace.visualstudio.com/items?itemName=adrianwilczynski.user-secrets)
