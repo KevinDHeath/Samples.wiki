@@ -6,15 +6,14 @@ This page provides details of the installed software I have for development.
 <details><summary>2022 (Professional) - 17.9.5</summary>
 
 Last update: *March 26, 2024* 🔆\
-Workloads: ASP.NET and web development, .NET desktop development, Data storage and processing
+Workloads..: *ASP.NET and web development, .NET desktop development, Data storage and processing*
 
 The following extensions are installed:
 - [File Differ](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.FileDiffer)
 - [HeatWave for Visual Studio 2022](https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17)
 - [Markdown Editor V2](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.MarkdownEditor2)
-- [Sandcastle Help File Builder (VS2022 and Later)](https://ewsoftware.github.io/SHFB/html/b128ad2a-787e-48c7-b946-f6953080c386.htm) _(February 20, 2024)_\
-_Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files_
-- [Visual Studio Spell Checker](https://github.com/EWSoftware/VSSpellChecker/releases)
+- [SHFB for Visual Studio 2017](https://ewsoftware.github.io/SHFB/html/b128ad2a-787e-48c7-b946-f6953080c386.htm) *(and Later)*
+- [Visual Studio Spell Checker](https://marketplace.visualstudio.com/items?itemName=EWoodruff.VisualStudioSpellCheckerVS2022andLater)
 
 </details>
 
@@ -46,7 +45,8 @@ The following extensions are installed:
 - [ILSpy](https://github.com/icsharpcode/ILSpy/releases) - 8.2.0 *(November 6, 2023)*
 - [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer/releases) - 6.0.64 *(August 22, 2022)*
 - [Report Generator](https://github.com/danielpalme/ReportGenerator/releases) - 5.2.4 *(March 28, 2024)* 🔆
-- [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/releases) - 2024.2.18.0 *(February 20, 2024)* 🔆
+- [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/releases) - 2024.2.18.0 *(February 20, 2024)* 🔆\
+*<sub><sup>Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files</sup></sub>*
 - [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/releases) - 3.4.4 *(April 6, 2023)*
 - [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 4.0.4 *(February 6, 2024)* 🔆
 
