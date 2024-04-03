@@ -75,7 +75,7 @@ dotnet new [short-name] --help
 ```
 
 | Template Name | Short Name | Language | Tags | 
-| ------------- | ---------- | -------- | ---- | 
+| :------------ | :--------- | :------- | :--- | 
 | API Controller | apicontroller | [C#] | Web/ASP.NET |
 | ASP.NET Core Empty | web | [C#],F# | Web/Empty |
 | ASP.NET Core gRPC Service | grpc | [C#] | Web/gRPC/API/Service |
