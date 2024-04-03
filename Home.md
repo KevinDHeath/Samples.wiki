@@ -1,13 +1,19 @@
 This repository contains projects generated using the .NET templates and can be used by
 Visual Studio *and* Visual Studio Code.
-- [Customize the build by folder](https://learn.microsoft.com/en-us/visualstudio/msbuild/customize-by-directory)
-- [Central Package Management](https://learn.microsoft.com/en-us/nuget/consume-packages/central-package-management)
+
+- Initialized with a README, a .gitignore template for VisualStudio, and the MIT license.
+- Manually added a Directory.Packages.props file, *see
+[Central Package Management](https://learn.microsoft.com/en-us/nuget/consume-packages/central-package-management)
+for more information*.
+- Created the solution `dotnet new sln --name Samples`
 
 ---
 
 Learn about my [technical references](References)
 
 Learn about my [installed software](Software)
+
+Learn about the [sample projects](Sample-Projects)
 
 Learn about [Visual Studio Code](Visual-Studio-Code)
 
