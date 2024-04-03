@@ -26,6 +26,7 @@ dotnet sln add src\ClassLibrary\ClassLibrary.csproj
 Enhancements:
 - Added central definition of data models, service interfaces and implementations.
 - Extended the `WeatherForecast` model to contain the season, determined by a new `WeatherCalculator` class.
+- Configured the project to produce a NuGet package.
 
 ## Console App
 ```powershell
@@ -72,6 +73,11 @@ Enhancements:
 dotnet new xunit --output tests\xUnitTestProject --no-restore
 dotnet sln add tests\xUnitTestProject\xUnitTestProject.csproj
 ```
+Enhancements:
+- Added a reference to the `ClassLibrary` project.
+- Added unit tests for the Extensions, Services and WeatherCalculator classes.
+- Added a `.runsettings` file and a `RunTests.ps1` powershell script to produce the test results.
+- Line coverage is 99% and branch coverage is 75%.
 ---
 
 <details><summary>.NET Templates</summary>
