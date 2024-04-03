@@ -28,8 +28,9 @@ This page provides links to technical references I use for development.
 - [Write a high-quality README for NuGet packages](https://devblogs.microsoft.com/nuget/write-a-high-quality-readme-for-nuget-packages/)
 
 ## .NET developer platform
-- [.NET 8.0 release notes](https://github.com/dotnet/core/blob/main/release-notes/8.0/README.md)
+- [Breaking changes in .NET](https://learn.microsoft.com/en-us/dotnet/core/compatibility/breaking-changes)
 - [Introduction and overview](https://learn.microsoft.com/en-us/dotnet/core/introduction)
+- [.NET 8.0 release notes](https://github.com/dotnet/core/blob/main/release-notes/8.0/README.md)
 - [Microsoft .NET and .NET Core Life-cycle](https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-and-net-core)
 - [.NET project SDKs](https://learn.microsoft.com/en-us/dotnet/core/project-sdk/overview)
 - [Target frameworks in SDK-style projects](https://learn.microsoft.com/en-us/dotnet/standard/frameworks)

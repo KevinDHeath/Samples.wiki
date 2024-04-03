@@ -42,23 +42,30 @@ Enhancements:
 dotnet new wpf --output src\WPFApplication --no-restore
 dotnet sln add src\WPFApplication\WPFApplication.csproj
 ```
-Had to manually add to `WPFApplication.csproj`:
+Manually added to `WPFApplication.csproj`:
 ```xml
   <ItemGroup>
     <None Include="App.xaml"/>
   </ItemGroup>
 ```
-[Running and debugging a WPF project in Visual Studio Code](https://github.com/Bigsby/wpf-vscode#in-csproj)
-
 > *Can only add new WPF items using Visual Studio*
 
 > :warning: The name `InitializeComponent` does not exist in the current context
 ([CS0103](https://github.com/dotnet/vscode-csharp/issues/5958))
 
 Enhancements:
-- Added a reference to the `ClassLibrary` project.
-- Added a counter custom control.
+- Added references to the `ClassLibrary` and `WPFCustomControlLib` projects.
+- Added the counter custom control.
 - Added a list of `WeatherForecast` using the `WeatherForecastEx` service.
+
+## WPF Custom Control Library
+```powershell
+dotnet new wpfcustomcontrollib --output src\WPFCustomControlLib --no-restore
+dotnet sln add src\WPFCustomControlLib\WPFCustomControlLib.csproj
+```
+Enhancements:
+- Added a counter custom control.
+- Added common resource styles that can be used by WPF applications.
 
 ## xUnit Test Project
 ```powershell
@@ -79,7 +86,7 @@ dotnet new [short-name] --help
 | API Controller | apicontroller | [C#] | Web/ASP.NET |
 | ASP.NET Core Empty | web | [C#],F# | Web/Empty |
 | ASP.NET Core gRPC Service | grpc | [C#] | Web/gRPC/API/Service |
-| ASP.NET Core Web API | webapi ✔️ | [C#],F# | Web/WebAPI/Web API/API/Service |
+| ✔️ ASP.NET Core Web API | webapi | [C#],F# | Web/WebAPI/Web API/API/Service |
 | ASP.NET Core Web API (native AOT) | webapiaot | [C#] | Web/Web API/API/Service |
 | ASP.NET Core Web App (Model-View-Controller) | mvc | [C#],F# | Web/MVC |
 | ASP.NET Core Web App (Razor Pages) | webapp,razor | [C#] | Web/MVC/Razor Pages |
@@ -88,11 +95,11 @@ dotnet new [short-name] --help
 | ASP.NET Core with React.js and Redux | reactredux | [C#] | Web/MVC/SPA |
 | Blazor Server App | blazorserver | [C#] | Web/Blazor |
 | Blazor Server App Empty | blazorserver-empty | [C#] | Web/Blazor/Empty |
-| Blazor Web App | blazor ✔️ | [C#] | Web/Blazor/WebAssembly |
+| ✔️ Blazor Web App | blazor | [C#] | Web/Blazor/WebAssembly |
 | Blazor WebAssembly App Empty | blazorwasm-empty | [C#] | Web/Blazor/WebAssembly/PWA/Empty |
 | Blazor WebAssembly Standalone App | blazorwasm | [C#] | Web/Blazor/WebAssembly/PWA |
-| Class Library | classlib ✔️ | [C#],F#,VB | Common/Library |
-| Console App | console ✔️ | [C#],F#,VB | Common/Console |
+| ✔️ Class Library | classlib | [C#],F#,VB | Common/Library |
+| ✔️ Console App | console | [C#],F#,VB | Common/Console |
 | dotnet gitignore file | gitignore,.gitignore | file | Config |
 | Dotnet local tool manifest file | tool-manifest | file | Config |
 | EditorConfig file | editorconfig,.editorconfig | file | Config |
@@ -119,11 +126,11 @@ dotnet new [short-name] --help
 | Windows Forms Class Library | winformslib | [C#],VB | Common/WinForms |
 | Windows Forms Control Library | winformscontrollib | [C#],VB | Common/WinForms |
 | Worker Service | worker | [C#],F# | Common/Worker/Web |
-| WPF Application | wpf ✔️ | [C#],VB | Common/WPF |
+| ✔️ WPF Application | wpf | [C#],VB | Common/WPF |
 | WPF Class Library | wpflib | [C#],VB | Common/WPF |
-| WPF Custom Control Library | wpfcustomcontrollib | [C#],VB | Common/WPF |
+| ✔️ WPF Custom Control Library | wpfcustomcontrollib | [C#],VB | Common/WPF |
 | WPF User Control Library | wpfusercontrollib | [C#],VB | Common/WPF |
-| xUnit Test Project | xunit ✔️ | [C#],F#,VB | Test/xUnit |
+| ✔️ xUnit Test Project | xunit | [C#],F#,VB | Test/xUnit |
 
 </details>
 
