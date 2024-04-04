@@ -75,9 +75,12 @@ dotnet sln add tests\xUnitTestProject\xUnitTestProject.csproj
 ```
 Enhancements:
 - Added a reference to the `ClassLibrary` project.
-- Added unit tests for the Extensions, Services and WeatherCalculator classes.
-- Added a `.runsettings` file and a `RunTests.ps1` powershell script to produce the test results.
-- Line coverage is 99% and branch coverage is 75%.
+- Added 23 unit tests for the Extensions, Services and WeatherCalculator classes.
+- Added a `.runsettings` file and a `RunTests.ps1` powershell script to produce the test results.\
+Line coverage is 99% and branch coverage is 81%.
+
+> ⚠️ In the solution this project is not configured for a Debug build, in Visual Studio Code it cannot be
+built individually but will be built automatically when the tests are run. This is not an issue in Visual Studio.
 ---
 
 <details><summary>.NET Templates</summary>
