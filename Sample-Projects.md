@@ -146,7 +146,7 @@ dotnet new [short-name] --help
 <details><summary>Solution Configurations</summary>
 
 | Sample Project      | Debug            | Release          | Testing          |
-| :-------------      | -----            | -------          | -------          |
+| :-------------      | :-----:          | :-------:        | :-------:        |
 | ASPNETCoreWebAPI    |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
 | BlazorWebApp        |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
 | ClassLibrary        |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
