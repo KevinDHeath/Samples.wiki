@@ -43,16 +43,16 @@ Enhancements:
 dotnet new wpf --output src\WPFApplication --no-restore
 dotnet sln add src\WPFApplication\WPFApplication.csproj
 ```
+> :warning: Problem: The name `InitializeComponent` does not exist in the current context
+([CS0103](https://github.com/dotnet/vscode-csharp/issues/5958))\
+> :x: Can only add new WPF components using Visual Studio
+
 Manually added to `WPFApplication.csproj`:
 ```xml
   <ItemGroup>
     <None Include="App.xaml"/>
   </ItemGroup>
 ```
-> *Can only add new WPF items using Visual Studio*
-
-> :warning: Problem: The name `InitializeComponent` does not exist in the current context
-([CS0103](https://github.com/dotnet/vscode-csharp/issues/5958))
 
 Enhancements:
 - Added references to the `ClassLibrary` and `WPFCustomControlLib` projects.
@@ -145,7 +145,7 @@ dotnet new [short-name] --help
 
 <details><summary>Solution Configurations</summary>
 
-| Sample Project      | Debug            | Release          | Testing          |
+|                     | Debug            | Release          | Testing          |
 | :-------------      | :-----:          | :-------:        | :-------:        |
 | ASPNETCoreWebAPI    |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
 | BlazorWebApp        |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
