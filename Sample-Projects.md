@@ -45,19 +45,20 @@ dotnet sln add src\WPFApplication\WPFApplication.csproj
 ```
 > :warning: Problem: The name `InitializeComponent` does not exist in the current context
 ([CS0103](https://github.com/dotnet/vscode-csharp/issues/5958))\
-> :x: Can only add new WPF components using Visual Studio
+Note that these errors are not preventing the building or running of the application. 
 
-Manually added to `WPFApplication.csproj`:
+Enhancements:
+
+- Added references to the `ClassLibrary` and `WPFCustomControlLib` projects.
+- Added the counter custom control.
+- Added a list of `WeatherForecast` using the `WeatherForecastEx` service.
+- Manually added to `WPFApplication.csproj`:
 ```xml
   <ItemGroup>
     <None Include="App.xaml"/>
   </ItemGroup>
 ```
-
-Enhancements:
-- Added references to the `ClassLibrary` and `WPFCustomControlLib` projects.
-- Added the counter custom control.
-- Added a list of `WeatherForecast` using the `WeatherForecastEx` service.
+> :x: Can only add new WPF components using Visual Studio
 
 ## WPF Custom Control Library
 ```powershell
