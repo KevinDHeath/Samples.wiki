@@ -43,22 +43,23 @@ Enhancements:
 dotnet new wpf --output src\WPFApplication --no-restore
 dotnet sln add src\WPFApplication\WPFApplication.csproj
 ```
-> :warning: Problem: The name `InitializeComponent` does not exist in the current context
-([CS0103](https://github.com/dotnet/vscode-csharp/issues/5958))\
-Note that these errors are not preventing the building or running of the application. 
+> :warning: **Problem:** "The name `InitializeComponent` does not exist in the current context
+([CS0103](https://github.com/dotnet/vscode-csharp/issues/5958))" errors.\
+*Note:* these errors do not prevent the building or running of the application.
 
 Enhancements:
 
 - Added references to the `ClassLibrary` and `WPFCustomControlLib` projects.
 - Added the counter custom control.
 - Added a list of `WeatherForecast` using the `WeatherForecastEx` service.
-- Manually added to `WPFApplication.csproj`:
+- To associate the`App.xaml`and `App.xaml.cs` files as a single item the following group
+needed to be added to the `WPFApplication.csproj` file:
 ```xml
   <ItemGroup>
     <None Include="App.xaml"/>
   </ItemGroup>
 ```
-> :x: Can only add new WPF components using Visual Studio
+> :x: Can only add new WPF component files using Visual Studio.
 
 ## WPF Custom Control Library
 ```powershell
