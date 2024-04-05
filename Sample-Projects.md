@@ -51,7 +51,7 @@ Manually added to `WPFApplication.csproj`:
 ```
 > *Can only add new WPF items using Visual Studio*
 
-> :warning: The name `InitializeComponent` does not exist in the current context
+> :warning: Problem: The name `InitializeComponent` does not exist in the current context
 ([CS0103](https://github.com/dotnet/vscode-csharp/issues/5958))
 
 Enhancements:
@@ -79,8 +79,6 @@ Enhancements:
 - Added a `.runsettings` file and a `RunTests.ps1` powershell script to produce the test results.\
 Line coverage is 99% and branch coverage is 81%.
 
-> ⚠️ In the solution this project is not configured for a Debug build, in Visual Studio Code it cannot be
-built individually but will be built automatically when the tests are run. This is not an issue in Visual Studio.
 ---
 
 <details><summary>.NET Templates</summary>
@@ -95,7 +93,7 @@ dotnet new [short-name] --help
 | API Controller | apicontroller | [C#] | Web/ASP.NET |
 | ASP.NET Core Empty | web | [C#],F# | Web/Empty |
 | ASP.NET Core gRPC Service | grpc | [C#] | Web/gRPC/API/Service |
-| ✔️ ASP.NET Core Web API | webapi | [C#],F# | Web/WebAPI/Web API/API/Service |
+| :heavy_check_mark: ASP.NET Core Web API | webapi | [C#],F# | Web/WebAPI/Web API/API/Service |
 | ASP.NET Core Web API (native AOT) | webapiaot | [C#] | Web/Web API/API/Service |
 | ASP.NET Core Web App (Model-View-Controller) | mvc | [C#],F# | Web/MVC |
 | ASP.NET Core Web App (Razor Pages) | webapp,razor | [C#] | Web/MVC/Razor Pages |
@@ -104,11 +102,11 @@ dotnet new [short-name] --help
 | ASP.NET Core with React.js and Redux | reactredux | [C#] | Web/MVC/SPA |
 | Blazor Server App | blazorserver | [C#] | Web/Blazor |
 | Blazor Server App Empty | blazorserver-empty | [C#] | Web/Blazor/Empty |
-| ✔️ Blazor Web App | blazor | [C#] | Web/Blazor/WebAssembly |
+| :heavy_check_mark: Blazor Web App | blazor | [C#] | Web/Blazor/WebAssembly |
 | Blazor WebAssembly App Empty | blazorwasm-empty | [C#] | Web/Blazor/WebAssembly/PWA/Empty |
 | Blazor WebAssembly Standalone App | blazorwasm | [C#] | Web/Blazor/WebAssembly/PWA |
-| ✔️ Class Library | classlib | [C#],F#,VB | Common/Library |
-| ✔️ Console App | console | [C#],F#,VB | Common/Console |
+| :heavy_check_mark: Class Library | classlib | [C#],F#,VB | Common/Library |
+| :heavy_check_mark: Console App | console | [C#],F#,VB | Common/Console |
 | dotnet gitignore file | gitignore,.gitignore | file | Config |
 | Dotnet local tool manifest file | tool-manifest | file | Config |
 | EditorConfig file | editorconfig,.editorconfig | file | Config |
@@ -135,11 +133,27 @@ dotnet new [short-name] --help
 | Windows Forms Class Library | winformslib | [C#],VB | Common/WinForms |
 | Windows Forms Control Library | winformscontrollib | [C#],VB | Common/WinForms |
 | Worker Service | worker | [C#],F# | Common/Worker/Web |
-| ✔️ WPF Application | wpf | [C#],VB | Common/WPF |
+| :heavy_check_mark: WPF Application | wpf | [C#],VB | Common/WPF |
 | WPF Class Library | wpflib | [C#],VB | Common/WPF |
-| ✔️ WPF Custom Control Library | wpfcustomcontrollib | [C#],VB | Common/WPF |
+| :heavy_check_mark: WPF Custom Control Library | wpfcustomcontrollib | [C#],VB | Common/WPF |
 | WPF User Control Library | wpfusercontrollib | [C#],VB | Common/WPF |
-| ✔️ xUnit Test Project | xunit | [C#],F#,VB | Test/xUnit |
+| :heavy_check_mark: xUnit Test Project | xunit | [C#],F#,VB | Test/xUnit |
+
+</details>
+
+---
+
+<details><summary>Solution Configurations</summary>
+
+| Sample Project      | Debug            | Release          | Testing          |
+| :-------------      | -----            | -------          | -------          |
+| ASPNETCoreWebAPI    |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
+| BlazorWebApp        |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
+| ClassLibrary        |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+| ConsoleApp          |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
+| WPFApplication      |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
+| WPFCustomControlLib |:heavy_check_mark:|:heavy_check_mark:|       :x:        |
+| xUnitTestProject    |:heavy_check_mark:|       :x:        |:heavy_check_mark:|
 
 </details>
 
