@@ -3,9 +3,9 @@ This page provides details of the installed software I have for development.
 ## Visual Studio
 [Downloads](https://visualstudio.microsoft.com/downloads/)
 
-<details><summary>2022 (Professional) - 17.9.5</summary>
+<details><summary>2022 (Professional) - 17.9.6</summary>
 
-Last update: *March 26, 2024* 🔆\
+Last update: *April 9, 2024* 🔆\
 Workloads..: *ASP.NET and web development, .NET desktop development, Data storage and processing*
 
 The following extensions are installed:
@@ -14,6 +14,7 @@ The following extensions are installed:
 - [Markdown Editor V2](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.MarkdownEditor2)
 - [SHFB for Visual Studio 2017](https://ewsoftware.github.io/SHFB/html/b128ad2a-787e-48c7-b946-f6953080c386.htm) *(and Later)*
 - [Visual Studio Spell Checker](https://marketplace.visualstudio.com/items?itemName=EWoodruff.VisualStudioSpellCheckerVS2022andLater)
+- [XAML Styler for Visual Studio 2022](https://marketplace.visualstudio.com/items?itemName=TeamXavalon.XAMLStyler2022) 🔆
 
 </details>
 
