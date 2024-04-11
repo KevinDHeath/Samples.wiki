@@ -49,7 +49,7 @@ The following extensions are installed:
 - [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/releases) - 2024.2.18.0 *(February 20, 2024)* 🔆\
 *<sub><sup>Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files</sup></sub>*
 - [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/releases) - 3.4.4 *(April 6, 2023)*
-- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 4.0.4 *(February 6, 2024)* 🔆
+- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 5.0.0 *(April 11, 2024)* 🔆
 
 ## SQL Server
 - [2020 Developer x64](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) - 16.0 *(October 29, 2023)*
