@@ -18,9 +18,9 @@ The following extensions are installed:
 
 </details>
 
-<details><summary>Code - 1.88.1</summary>
+<details><summary>Code - 1.89.0</summary>
 
-Last update: *April 12, 2024* 🔆
+Last update: *May 7, 2024* 🔆
 
 The following extensions are installed:
 - [.NET Core User Secrets](https://marketplace.visualstudio.com/items?itemName=adrianwilczynski.user-secrets)
