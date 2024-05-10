@@ -60,4 +60,4 @@ dotnet tool update --global dotnet-reportgenerator-globaltool
 
 ## SQL Server
 - [2020 Developer x64](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) - 16.0 *(October 29, 2023)*
-- [Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) - 20.0 *(March 27, 2024)*
+- [Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) - 20.1 *(April 9, 2024)* 🔆
