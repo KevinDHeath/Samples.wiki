@@ -1,6 +1,7 @@
 This page provides details of the installed software I have for development.
 
 ## Visual Studio
+[Release Notes](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes)\
 [Downloads](https://visualstudio.microsoft.com/downloads/)
 
 <details><summary>2022 (Professional) - 17.10.2</summary>
@@ -18,9 +19,9 @@ The following extensions are installed:
 
 </details>
 
-<details><summary>Code - 1.90.0</summary>
+<details><summary>Code - 1.90.1</summary>
 
-Last update: *June 11, 2024* 🔆
+Last update: *June 14, 2024* 🔆
 
 The following extensions are installed:
 - [.NET Core User Secrets](https://marketplace.visualstudio.com/items?itemName=adrianwilczynski.user-secrets)
