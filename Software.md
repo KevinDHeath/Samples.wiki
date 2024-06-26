@@ -19,9 +19,9 @@ The following extensions are installed:
 
 </details>
 
-<details><summary>Code - 1.90.1</summary>
+<details><summary>Code - 1.90.2</summary>
 
-Last update: *June 14, 2024* 🔆
+Last update: *June 22, 2024* 🔆
 
 The following extensions are installed:
 - [.NET Core User Secrets](https://marketplace.visualstudio.com/items?itemName=adrianwilczynski.user-secrets)
@@ -43,14 +43,15 @@ The following extensions are installed:
 </details>
 
 ## Tools
-- [Git for Windows 64-bit](https://git-scm.com/) - 2.45.0 *(April 29, 2024)* 🔆
+- [Git for Windows 64-bit](https://git-scm.com/) - 2.45.0 *(April 29, 2024)*
+- [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows) - 7.4.3 *(June 19, 2024)* 🔆
 - [ILSpy](https://github.com/icsharpcode/ILSpy/releases) - 8.2.0 *(November 6, 2023)*
 - [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer/releases) - 6.0.64 *(August 22, 2022)*
-- [Report Generator](https://github.com/danielpalme/ReportGenerator/releases) - 5.2.5 *(April 23, 2024)* 🔆
+- [Report Generator](https://github.com/danielpalme/ReportGenerator/releases) - 5.2.5 *(April 23, 2024)*
 - [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/releases) - 2024.2.18.0 *(February 20, 2024)*\
 *<sub><sup>Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files</sup></sub>*
 - [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/releases) - 3.4.4 *(April 6, 2023)*
-- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 5.0.0 *(April 11, 2024)* 🔆
+- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 5.0.0 *(April 11, 2024)*
 
 <details><summary>.NET Global Tools</summary>
 
