@@ -4,9 +4,9 @@ This page provides details of the installed software I have for development.
 [Release Notes](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes)\
 [Downloads](https://visualstudio.microsoft.com/downloads/)
 
-<details><summary>2022 (Professional) - 17.10.3</summary>
+<details><summary>2022 (Professional) - 17.10.4</summary>
 
-Last update: *June 18, 2024* 🔆\
+Last update: *July 9, 2024* 🔆\
 Workloads..: *ASP.NET and web development, .NET desktop development, Data storage and processing*
 
 The following extensions are installed:
