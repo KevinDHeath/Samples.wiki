@@ -19,9 +19,9 @@ The following extensions are installed:
 
 </details>
 
-<details><summary>Code - 1.91.0</summary>
+<details><summary>Code - 1.91.1</summary>
 
-Last update: *July 3, 2024* 🔆
+Last update: *July 13, 2024* 🔆
 
 The following extensions are installed:
 - [.NET Core User Secrets](https://marketplace.visualstudio.com/items?itemName=adrianwilczynski.user-secrets)
@@ -44,7 +44,7 @@ The following extensions are installed:
 
 ## Tools
 - [Git for Windows 64-bit](https://git-scm.com/) - 2.45.0 *(April 29, 2024)*
-- [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows) - 7.4.3 *(June 19, 2024)* 🔆
+- [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4#installing-the-msi-package) - 7.4.4 *(July 25, 2024)* 🔆
 - [ILSpy](https://github.com/icsharpcode/ILSpy/releases) - 8.2.0 *(November 6, 2023)*
 - [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer/releases) - 6.0.64 *(August 22, 2022)*
 - [Report Generator](https://github.com/danielpalme/ReportGenerator/releases) - 5.2.5 *(April 23, 2024)*
