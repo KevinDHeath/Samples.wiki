@@ -45,6 +45,8 @@ See [Installed Software](https://github.com/KevinDHeath/Samples/wiki/Software#vi
 <details><summary>CLI examples</summary>
 
 ```powershell
+dotnet --list-sdks # List all installed SDK versions
+
 cd [repository folder]
 dotnet new list # List all template types
 dotnet new [type] --help # Specific options
