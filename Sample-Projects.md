@@ -8,6 +8,18 @@ Enhancements:
 - Added a `MovieReview` controller using the `IMovieReview` service.
 - Modified the `WeatherForecast` controller to use the `IWeatherForecast` service.
 
+## Blazor Identity
+```powershell
+dotnet new blazor --output src\BlazorIdentity --auth Individual --no-restore
+```
+Enhancements:
+- ⚠️ Replaced the reference to `Microsoft.EntityFrameworkCore.Tools` with `Microsoft.EntityFrameworkCore.Design`
+to use the global tool. See the README file for information on building the database. 
+
+```powershell
+dotnet sln add src\BlazorIdentity\BlazorIdentity.csproj
+```
+
 ## Blazor Web App
 ```powershell
 dotnet new blazor --output src\BlazorWebApp --no-restore
