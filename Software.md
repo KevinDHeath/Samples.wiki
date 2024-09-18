@@ -4,9 +4,9 @@ This page provides details of the installed software I have for development.
 [Release Notes](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes)\
 [Downloads](https://visualstudio.microsoft.com/downloads/)
 
-<details><summary>2022 (Professional) - 17.11.3</summary>
+<details><summary>2022 (Professional) - 17.11.4</summary>
 
-Last update: *September 11, 2024* 🔆\
+Last update: *September 17, 2024* 🔆\
 Workloads..: *ASP.NET and web development, .NET desktop development, Data storage and processing*
 
 The following extensions are installed:
@@ -19,9 +19,9 @@ The following extensions are installed:
 
 </details>
 
-<details><summary>Code - 1.92.2</summary>
+<details><summary>Code - 1.92.3</summary>
 
-Last update: *August 20, 2024* 🔆
+Last update: *September 17, 2024* 🔆
 
 The following extensions are installed:
 - [.NET Core User Secrets](https://marketplace.visualstudio.com/items?itemName=adrianwilczynski.user-secrets)
